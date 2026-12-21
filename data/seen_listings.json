@@ -1,388 +1,1498 @@
 {
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-21",
   "seen": {
     "447c198b8ba0a2d8af0a955315eb64fe": {
       "title": "Congressional Policy Lead",
       "org": "",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "2ef884cff0af23158b71ce9323c5b164": {
-      "title": "Intern, Responsible AI",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
     "37d8916c74bedc5083368442ed98d554": {
       "title": "Course, Introduction to AI Safety",
       "org": "",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
-    "6ca95f704579dd7ef40f82d7d69a48e1": {
-      "title": "Communications Lead, AI Safety",
+    "2ef884cff0af23158b71ce9323c5b164": {
+      "title": "Intern, Responsible AI",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "2736a786c3220deb638ade81929950ac": {
+      "title": "Research Scientist, Frontier AI Safety and Alignment",
       "org": "",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "c6e8d23759c24adb0dee48addc320b15": {
-      "title": "Arc Science Fellows",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "0cfda627bb71603c450e6b71ef586c8b": {
-      "title": "Expression of Interest, Founder of AI Safety Group",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
     "7d393bc0c66ef9ad7d3fdd14084743ab": {
       "title": "Fellowship, Young Leaders in Foreign and Security Policy",
       "org": "",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "07276ae746d82d1d85085ee9216f58e2": {
-      "title": "Governance Lead, Frontier Safety",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "b6b88e562f9d7fda9beecc3f7c401380": {
-      "title": "Research Fellowship (Spring 2027)",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "f94705a35fd8566ef016f74dac508376": {
-      "title": "Mathematical Scientist, AI Safety Research",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "54ad0822a7c4c2f009a049bdc61a8804": {
-      "title": "Postdoctoral Fellow",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "05f2b8e4c1faa3afee6526c29f50e735": {
-      "title": "Senior Policy Manager",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "517b1e231ea7c098212c5e769f283f46": {
-      "title": "Generalist, Fellowships",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "b6fc67bf1a8de36600b8762d52eb3d7d": {
-      "title": "Red Teaming Fellowship",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "315ef51f2cd2e0f0b8b55423d0eb6838": {
-      "title": "Product Policy Manager, Access Programs",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "385a581109163f2b491c29272ba0ddb5": {
-      "title": "Technical AI Safety Upskilling Resources",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "2eb24620fe006f3daa6d7b2afbb545b4": {
-      "title": "Expression of Interest, AI Policy Roles in Congress",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "c9c31e2ef10cfc08ff216f6e1176eff0": {
-      "title": "Special Advisor, Superintendent for Technology Policy",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "0d7a3a6a9019400bf62af63ca47e3ecc": {
-      "title": "Legislative and Advocacy Strategist, Corruption and Oversight",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "a078915949e50fd1d4690181a7bd8e99": {
-      "title": "Research Manager, AI Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "e9cdfe4c12f3a9d3af2d40ce3a88e2f7": {
-      "title": "Various Opportunities, DLI Fellowships and Programs",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "44cf94bee15b1a9a0b6d40d749cdaf45": {
-      "title": "Innovation Fellowship",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "bca982b9ce9d27321ee8b1f34e276b0b": {
-      "title": "AI Red Teamer, Frontier AI Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "1dc11360556f1b832c795939170ef578": {
-      "title": "Director of AI and Society, Number 10 Policy Unit",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "49a2867fe10155a73d488bb66d128eb8": {
-      "title": "Postdoctoral Fellow, AI Institute",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "c54fb301a5312727c0551b53f8e1ebe9": {
-      "title": "Research Associate Fellow",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "197496ac8ff722baf2d8d914a74788a8": {
-      "title": "Senior Policy Associate / Policy Advisor",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "8aac9963761ff650b4dbfedcfd6d8cc9": {
-      "title": "Specialist, Redteaming, Auditing, and Compliance",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "cdfc55f9ee8fd21d2f1d53e4c77937ae": {
-      "title": "Various Fellowships",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "dca95865ff709d649d892716d4ed82c3": {
-      "title": "Program Associate / Program Manager, AI Policy Lab",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "b0ca7c4aa5dce63c3f47042a07d050f6": {
-      "title": "Intern, Legal, Policy, Research or Technology (Summer 2027)",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "24ecf81a576eee147215df339d6c96dc": {
-      "title": "Technical Policy Researcher",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "095a2db991ed224d89fb001cc3a37bb8": {
-      "title": "Postdoctoral Researcher, AI-Based Technology Forecasting, Foresight and Trustworthy AI Policy",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "7b9425282a7f98743240e7f6f7037173": {
-      "title": "Research Engineer / Research Scientist, Pretraining Alignment",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "964c2e9fca0b0b7a93ca1cbd962783cd": {
-      "title": "Standards Lead and Program Manager, AI Evaluator Forum",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "8299c7d740760cc0e4c397f669d86142": {
-      "title": "Policy Counsel / Associate Policy Counsel",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "c6c6e9acca4db4ed58b39229875299aa": {
-      "title": "Policy Fellowships Programme",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "d714353b0711aef3a9c72750745ba0bb": {
-      "title": "Senior / Principal Chemist, AI Safety",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "278667e18901a8a98dfa3f9cc82e0532": {
-      "title": "Digital Policy Hub Fellow (2027-2028)",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "e5db6527ff675311e57488e121990720": {
-      "title": "Principal, Programs and Policy, Coalitions",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "11aedddb3e4648b327e6fb59ae40068b": {
-      "title": "Regional Director, State Government Affairs",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "8f0a271844dd3e08697158b72b11c229": {
-      "title": "List of Short-Term Policy Programs",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "6b131875482b7109a4e9cf4f96e3032e": {
-      "title": "Researcher, Misalignment Monitoring Lead",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "6228360709e8034ea2137946b2a8e549": {
-      "title": "Research Program Manager, Frontier Assurance",
-      "org": "",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-12-15"
-    },
-    "64cb48e11799f7aaaf9f5d651187f4b1": {
-      "title": "Director of Federal Policy",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "35a659feaa3be416efe19838633a3931": {
-      "title": "Special Projects Fellow",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "00df2dd7c3e72e45ba006d65aa4ccdbd": {
-      "title": "Regulatory and Legal Policy Expert",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "fcafcdef3492889b1f0b49dd0ffd460b": {
-      "title": "Digital Minds Fellowship (Summer 2027)",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "bed0fb0a10a36b943cf0e7d6fdc0ea52": {
-      "title": "William Randolph Hearst Fellow",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "9e8109bbb84da3f1d1029284c30a4be8": {
-      "title": "Senior Counsel, Corporate Governance",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "6abf906f66507ff5146b19ae003bf5b8": {
-      "title": "Funding, Programs and Events on Global Catastrophic Risk, Effective Altruism, and Other Topics",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "291d196712eb6055b0e2e3ad69fa9b30": {
-      "title": "Research Intern, AI Safety, Alignment, and Post-Training",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "8fcf18a59732be39baaacd127c570944": {
-      "title": "Fellow / Senior Fellow, Energy, Economics, and Security Program",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "4c478d8420abc3a4de2b7f55e67f9e6a": {
-      "title": "The Hertz Fellowship",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "bf3c68208bf59638e4af14ca3f6931d5": {
-      "title": "Policy Design Manager, Conventional Weapons",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "67b28fb4b57ff1d998a724bb89c639a1": {
-      "title": "Global Burden of Disease Fellow",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "008b548feae9d638f6f6ba880db58356": {
-      "title": "Government Fellowship Program, IEEE-USA",
-      "org": "",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-15"
-    },
-    "c635c3eb2a67bc6a3cd8b9c9da58d0c2": {
-      "title": "Senior / Principal Computational Biologist, AI Safety",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "25429ab6e88dc0ff7c5580c11d2e1516": {
-      "title": "Alignment Scientist / Engineer",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "fd82cc236f0d0998d5eacbdd4b29ea64": {
-      "title": "PhD Student, Assistantship, AI Safety, Generative AI, and Agentic AI Systems",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "41507f3bfcb1e92dca8a9a75a108dfdb": {
-      "title": "Foresight Fellowship",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "7e40c87306a5df208267620dbf729e28": {
-      "title": "Alignment Research Manager",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "e2b8677134fc656ad7506690308e734d": {
-      "title": "Chief, Policy Making Organ Secretariat Support",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
     "ba669b0c97d014737b0d048c5b7fa6e3": {
       "title": "ASI Takeoff Facilitation Fellowship",
       "org": "",
       "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "57770f59fdd655bb7743cf62b8830bcc": {
+      "title": "Model Policy Manager, Emerging AI Misuse",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "3855f846144628d80f55b1cd6b33cf2e": {
+      "title": "Policy Researcher / Senior Policy Researcher",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "12957fa92bdfd3bab02d94528fe82e8f": {
+      "title": "Research Fellow, AI Economics and Governance",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "0cfda627bb71603c450e6b71ef586c8b": {
+      "title": "Expression of Interest, Founder of AI Safety Group",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "43c7eff8834b9f0a84bd157500832b71": {
+      "title": "Principal, Programs and Policy, Political Economy of AI",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "7e93ca158b7cd3a7b9031d90b1e04fda": {
+      "title": "Committee Member, AI Alignment Document Review",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "f7dd7d2794824e37c795d930119308e7": {
+      "title": "Career Bootcamp, AI Safety",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "c83ae323cdad3eb85e21032977da1d5e": {
+      "title": "Member of Technical Staff, Automating AI Safety Research",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "116f574fc4567139a16cd0dc1da18ba3": {
+      "title": "Robot Integration Engineer, Physical AI Safety and Security",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "bb19e538d3e50893bdca4b5ff932d5a0": {
+      "title": "Policy Lead, California",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "07276ae746d82d1d85085ee9216f58e2": {
+      "title": "Governance Lead, Frontier Safety",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "8a5b11bb0d4eee57f52abe9527fbf4d2": {
+      "title": "List of Top US Policy Master's Programmes",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "11aedddb3e4648b327e6fb59ae40068b": {
+      "title": "Regional Director, State Government Affairs",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "bb6c69e573cf44fb4f8a1c2120fa3967": {
+      "title": "Policy Analyst, AI Risk and Governance",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "f76295a90a3d151bdc4ba02fdb34b4e0": {
+      "title": "Policy Director / Senior Policy Director, Frontier Safety, Accountability and Preparedness",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "c6e8d23759c24adb0dee48addc320b15": {
+      "title": "Arc Science Fellows",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "6973af770b8928ad439c5e0dd45a47d8": {
+      "title": "Data Scientist / Senior Data Scientist, AI Policy",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "315ef51f2cd2e0f0b8b55423d0eb6838": {
+      "title": "Product Policy Manager, Access Programs",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "dca95865ff709d649d892716d4ed82c3": {
+      "title": "Program Associate / Program Manager, AI Policy Lab",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "92190cd0ed57e4184130f20c7a6a90db": {
+      "title": "Head of U.S. Policy",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "517b1e231ea7c098212c5e769f283f46": {
+      "title": "Generalist, Fellowships",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "e9cdfe4c12f3a9d3af2d40ce3a88e2f7": {
+      "title": "Various Opportunities, DLI Fellowships and Programs",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "44cf94bee15b1a9a0b6d40d749cdaf45": {
+      "title": "Innovation Fellowship",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "e71bc8475bf6215bd300d77a5b559488": {
+      "title": "Senior AI Fellow, California Governor's Office of Emergency Services",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "fafeeac84365391e52e5c51e81ce1653": {
+      "title": "Model Policy Manager, Agentic Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "49a2867fe10155a73d488bb66d128eb8": {
+      "title": "Postdoctoral Fellow, AI Institute",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "54ad0822a7c4c2f009a049bdc61a8804": {
+      "title": "Postdoctoral Fellow",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "6ca95f704579dd7ef40f82d7d69a48e1": {
+      "title": "Communications Lead, AI Safety",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "a078915949e50fd1d4690181a7bd8e99": {
+      "title": "Research Manager, AI Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "cdfc55f9ee8fd21d2f1d53e4c77937ae": {
+      "title": "Various Fellowships",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "e2b8677134fc656ad7506690308e734d": {
+      "title": "Chief, Policy Making Organ Secretariat Support",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "d0a93d5711e61f9f19a873def87b9dcc": {
+      "title": "Summer Research Fellowship, Legal Frontiers",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "d1f7075a38c50f2705536a936cd53b95": {
+      "title": "Senior GenAI Safety Researcher, Frontier Risk",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "385a581109163f2b491c29272ba0ddb5": {
+      "title": "Technical AI Safety Upskilling Resources",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "3ea117cede2cde11978e880f201acfa3": {
+      "title": "Policy Analyst / Senior Policy Analyst",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "27c9c46183e935686b1d4dcd818417ae": {
+      "title": "Policy Development, Safety Practices and Standards",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "d714353b0711aef3a9c72750745ba0bb": {
+      "title": "Senior / Principal Chemist, AI Safety",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "6b131875482b7109a4e9cf4f96e3032e": {
+      "title": "Researcher, Misalignment Monitoring Lead",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "53825c7d1a915601b1db1af5242e6cbd": {
+      "title": "AI Safety Context Accelerator",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "e5db6527ff675311e57488e121990720": {
+      "title": "Principal, Programs and Policy, Coalitions",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "c9c31e2ef10cfc08ff216f6e1176eff0": {
+      "title": "Special Advisor, Superintendent for Technology Policy",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "1cb3a85b1414378009460437d2d24485": {
+      "title": "Member of Staff, Government Affairs",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "6d79a8136de456a8ff2c250fd2ff2339": {
+      "title": "Evals, Benchmarks, AI Safety",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "60be12955703d05b7047801a1e118296": {
+      "title": "Co-Founder Matching, AI Safety",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "00df2dd7c3e72e45ba006d65aa4ccdbd": {
+      "title": "Regulatory and Legal Policy Expert",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "964c2e9fca0b0b7a93ca1cbd962783cd": {
+      "title": "Standards Lead and Program Manager, AI Evaluator Forum",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "fcafcdef3492889b1f0b49dd0ffd460b": {
+      "title": "Digital Minds Fellowship (Summer 2027)",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "9e8109bbb84da3f1d1029284c30a4be8": {
+      "title": "Senior Counsel, Corporate Governance",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "6abf906f66507ff5146b19ae003bf5b8": {
+      "title": "Funding, Programs and Events on Global Catastrophic Risk, Effective Altruism, and Other Topics",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "6228360709e8034ea2137946b2a8e549": {
+      "title": "Research Program Manager, Frontier Assurance",
+      "org": "",
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-21"
+    },
+    "b6fc67bf1a8de36600b8762d52eb3d7d": {
+      "title": "Red Teaming Fellowship",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "49075bf16c1cbc2a6e009785f3e9af7b": {
+      "title": "Principal Research Scientist, AI Safety",
+      "org": "",
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-21"
+    },
+    "8fcf18a59732be39baaacd127c570944": {
+      "title": "Fellow / Senior Fellow, Energy, Economics, and Security Program",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "8f0a271844dd3e08697158b72b11c229": {
+      "title": "List of Short-Term Policy Programs",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "4c478d8420abc3a4de2b7f55e67f9e6a": {
+      "title": "The Hertz Fellowship",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "8299c7d740760cc0e4c397f669d86142": {
+      "title": "Policy Counsel / Associate Policy Counsel",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "bf3c68208bf59638e4af14ca3f6931d5": {
+      "title": "Policy Design Manager, Conventional Weapons",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "b0ca7c4aa5dce63c3f47042a07d050f6": {
+      "title": "Intern, Legal, Policy, Research or Technology (Summer 2027)",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "c784b5cdaadcc4301e192bb0cd52df22": {
+      "title": "EU Policy Officer",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "3f37697d28aa75bbdf73eee4681f83ce": {
+      "title": "Senior Counsel, Technology Policy",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "25429ab6e88dc0ff7c5580c11d2e1516": {
+      "title": "Alignment Scientist / Engineer",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "7e40c87306a5df208267620dbf729e28": {
+      "title": "Alignment Research Manager",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "1dc11360556f1b832c795939170ef578": {
+      "title": "Director of AI and Society, Number 10 Policy Unit",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "fd82cc236f0d0998d5eacbdd4b29ea64": {
+      "title": "PhD Student, Assistantship, AI Safety, Generative AI, and Agentic AI Systems",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "62e38d8469097f51b509245c4d0cf822": {
+      "title": "Researcher, Alignment",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "2eb24620fe006f3daa6d7b2afbb545b4": {
+      "title": "Expression of Interest, AI Policy Roles in Congress",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "278667e18901a8a98dfa3f9cc82e0532": {
+      "title": "Digital Policy Hub Fellow (2027-2028)",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "bb6b08ff668ba2d5f0f151fc19d0f2c2": {
+      "title": "Breakthrough Fellowship",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "f8f89e5542802d04401b6db13915bb9b": {
+      "title": "Talent Pool, Senior Policy Experts in AI",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "d9bacdf123a8bcb7af621fc3c28618ea": {
+      "title": "Principal, Programs and Policy, Philanthropic Partnerships",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "67b28fb4b57ff1d998a724bb89c639a1": {
+      "title": "Global Burden of Disease Fellow",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "c5aa0510c05b4525b247ab8cce286dbf": {
+      "title": "Policy Advisor, AI Governance",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "3874508ccb02dbf6e0ccfc67506402da": {
+      "title": "Technical AI Governance DPhil Studentship",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "ae28c3c6c5fc0db1a8740d443530548a": {
+      "title": "Fellowship (Fall 2026)",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "bed0fb0a10a36b943cf0e7d6fdc0ea52": {
+      "title": "William Randolph Hearst Fellow",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "fc58dd49ca257dcbd6efe652d4e2556e": {
+      "title": "Program Lead, Technical AI Safety Project Sprint",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "bca982b9ce9d27321ee8b1f34e276b0b": {
+      "title": "AI Red Teamer, Frontier AI Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "58a07fb96dfb00d2519d2ae689c533eb": {
+      "title": "Pre-Doctoral Fellows Program",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "0b34be80769d06f5493ff6bd52097cc0": {
+      "title": "Technical Alignment Research Accelerator (Round 1, 2027)",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "985b494f1ca0b9cc30fdf2e657434fdf": {
+      "title": "Research Program Associate, AI Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "4334ce6fac66de627329269723df08fb": {
+      "title": "Intern, Policy (Summer 2027)",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "50959fc840ec180f3a545fc35096bad9": {
+      "title": "Postdoctoral Research Fellow, AI, Natural and Artificial Minds",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "96049f0eca390237df15eb83639cff55": {
+      "title": "U.S. Policy Associate",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "c635c3eb2a67bc6a3cd8b9c9da58d0c2": {
+      "title": "Senior / Principal Computational Biologist, AI Safety",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "77b4dc2839e1a42b0147a2395e70090f": {
+      "title": "AI and Fiscal Policy Fellow",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "5d695b81054c8a64146ecdcb5281ac2a": {
+      "title": "Request for Proposals, AI Safety Grant",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "6f9f9a8d86366543c66bc27a4798d3e3": {
+      "title": "Legislative Associate",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "a345408d6c8bd9384cae3f2ef8b399ab": {
+      "title": "Senior Operations Associate, Finance and Compliance",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "cf2870864fe9de36227d9ebed83d7b4a": {
+      "title": "Senior Research Scientist, AI Safety Evaluations",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "96f62e902152ec365be811f4210f1751": {
+      "title": "Policy Counsel",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "c6c6e9acca4db4ed58b39229875299aa": {
+      "title": "Policy Fellowships Programme",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "c54fb301a5312727c0551b53f8e1ebe9": {
+      "title": "Research Associate Fellow",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "6880dae56ac1655f4de604976b6f3188": {
+      "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "593a670c1e1a9b3c9a9989a61dfd11c1": {
+      "title": "Fellow / Senior Fellow, Technology and National Security Program",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "a8f7e3ce09a9622dc8c281ddab432299": {
+      "title": "Research Engineer / Scientist, Alignment Science, London",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "35a659feaa3be416efe19838633a3931": {
+      "title": "Special Projects Fellow",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "593b3b13e0390daf4a57a6fc68839047": {
+      "title": "Fellowship",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "d0a896a621c64009079a711bc7af543a": {
+      "title": "Research Scientist, Multi-Agent Safety and Alignment",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "a537d550535d48cf2149abdd55df1ae6": {
+      "title": "Residential Fellowship, SAIGE",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "d6791d53ef4dc830cf0bacda2d8d18ef": {
+      "title": "Director of Government Affairs / Government Affairs Lead",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "76a913d7b5aa177ad03fa189310ad752": {
+      "title": "Fellow",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "5f8749d7221c47c76e6407d8338c64f7": {
+      "title": "Data Analyst / Policy Analyst, AI and Economics",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "8982499a2f6c2085753b0e6a0fc40882": {
+      "title": "Internship, Machine Learning and AI Safety Research, Beijing",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "41507f3bfcb1e92dca8a9a75a108dfdb": {
+      "title": "Foresight Fellowship",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "2a44314850d1a1b4e2befbeeb3431905": {
+      "title": "Teacher, Technical AI Safety / AI Governance and Strategy",
+      "org": "",
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-21"
+    },
+    "1411ff92ae2066f91ecfe49efdec2814": {
+      "title": "Head of AI Safety and Security Research",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "74c40e8716605f48e1cdeaa968efd832": {
+      "title": "Research Scientist, AI Alignment",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "553223be89b700f6cec2570418e8c052": {
+      "title": "State Policy Director",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "de330924b713f4d97ff7b6900dbfdb69": {
+      "title": "Policy Analyst",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "095a2db991ed224d89fb001cc3a37bb8": {
+      "title": "Postdoctoral Researcher, AI-Based Technology Forecasting, Foresight and Trustworthy AI Policy",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "c3424e03052bc38f15c6b39ec458f8bb": {
+      "title": "List of US Policy Fellowships",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "e4e0edd36bed62fe0f6d3eb6a3af423f": {
+      "title": "Policy Director",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "465d7a7f2053aaeaa03b2033286f2bf0": {
+      "title": "Summer Fellowship",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "ec81888f20011c4241c7d773e8fb1498": {
+      "title": "Research Fellow, AI Interpretability",
+      "org": "",
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-12-21"
+    },
+    "b643989d74b9be81a7837b7a1e03a59c": {
+      "title": "Co-founder, EU AI Policy",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "e49acfc6a391e80be0390c49ecbfb351": {
+      "title": "Researcher, Alignment Interpretability",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "2732ecb079832be98ef60b06595bdfd2": {
+      "title": "Field Research Fellowship",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "6e7d7a6628c0779a3b2a7b416f4db73d": {
+      "title": "Procurement Policy Specialist",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "8aac9963761ff650b4dbfedcfd6d8cc9": {
+      "title": "Specialist, Redteaming, Auditing, and Compliance",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "0b4641fb6fd5d0e8dfd2b2ae8a0f869b": {
+      "title": "Research Operations Specialist, Alignment Team",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "f0ed9ab92bf0bdee94dd224fea48e3f1": {
+      "title": "Fellow, AI Resilience",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "e672b625316b38c682fbfd50c08d8874": {
+      "title": "Government Fellows",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "008b548feae9d638f6f6ba880db58356": {
+      "title": "Government Fellowship Program, IEEE-USA",
+      "org": "",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-21"
+    },
+    "6043e79911cc73ad26ef15b70dabd865": {
+      "title": "Siegel Public Interest Technology Summer Fellowship (2027)",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "e03e03b3ede1a9ce224b897a8dae9d36": {
+      "title": "Lead Machine Learning Engineer, National Security and AI Safety",
+      "org": "",
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-21"
+    },
+    "fe107794bb9a48a40eda1d2973dd0723": {
+      "title": "Expressions of Interest, Policy and Engineering",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "4a83bb12243ffd5a7f09e26c02a7d1d4": {
+      "title": "Distinguished Chair, Space Defense Policy",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "2a96ce11691b3b4b921276de9c7bb06c": {
+      "title": "Senior / Principal Materials Scientist, AI Safety",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "8b6001e5ff0702af9eeeeb51f4ff5194": {
+      "title": "Director, Government Affairs",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "197496ac8ff722baf2d8d914a74788a8": {
+      "title": "Senior Policy Associate / Policy Advisor",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "88b22c374673eeb9fdadacf4029c13be": {
+      "title": "Head of Public Affairs",
+      "org": "",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-21"
+    },
+    "7211084e4c1f3d5da30912b793377607": {
+      "title": "US Policy Team Member",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "9ac0cb01b37023abb7cf93947967e7fd": {
+      "title": "Policy Analyst and Advisor, Security Futures Lab",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "c128191d8b8cbbf17b930801ae95873c": {
+      "title": "Research Associate, AI Safety (x2)",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "64cb48e11799f7aaaf9f5d651187f4b1": {
+      "title": "Director of Federal Policy",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "767fa410703522f0e022f34c19704a8e": {
+      "title": "Internships, US Policy",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "f64a4d4d395b7e220e9702ae22924d30": {
+      "title": "Congressional Fellow",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "ddf1156ca1293d2bf6dd659cc4adf3bc": {
+      "title": "Research Engineer, Chemical, Biological, and Nuclear AI Safety, London",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "d343393d57809901b3e5e1d7e7c92d38": {
+      "title": "Technical AI Safety Project Sprint",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "c73204d480e2f27a4297092e87980c46": {
+      "title": "Virologist, AI Safety and Evaluations",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "9542873e212bb736415cb2be1dea2250": {
+      "title": "AI Policy Associate / AI Policy Researcher",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "363049f99952c1406ca6897b4305a2f9": {
+      "title": "Policy Generalist",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "ca51956e346f5645df78f504d7b817bb": {
+      "title": "Expression of Interest, Senior Research Fellow",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "fa526f484632cdf1a5bf8c46b4ee9077": {
+      "title": "Research Fellow, AI Alignment and Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "12bc88859e4487c00c7c63b0400925d0": {
+      "title": "Senior Instructor, Deep Field Fellowship",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "f97a344957fcfe8618170e9d3e68a55b": {
+      "title": "Non-Trivial Fellowship",
+      "org": "",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "c64e9a378679cc7c4e97a712c5941a2e": {
+      "title": "Founders Fellowship",
+      "org": "",
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-21"
+    },
+    "9e9831bc099b8a8ba4b2dd7430013d78": {
+      "title": "Junior Oversight Policy Analyst / Senior Oversight Policy Analyst",
+      "org": "",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "85df967ae25f546ade080c34cb3ba8ba": {
+      "title": "AI Fellowship, Member of Technical Staff",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "4ca330f4b3ea39c769977bc89cb542c1": {
+      "title": "Intern, Center for China Analysis, Foreign Policy and National Security, (Winter / Spring)",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "0e3fe3c483b31c0748bfea4a3160132b": {
+      "title": "Researcher, Alignment Chain of Thought Monitorability",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "cde1eb0dc31b3f8d8a5122f1928dacf4": {
+      "title": "Policy Lead",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "7b9425282a7f98743240e7f6f7037173": {
+      "title": "Research Engineer / Research Scientist, Pretraining Alignment",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "f94705a35fd8566ef016f74dac508376": {
+      "title": "Mathematical Scientist, AI Safety Research",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "0ea28cd3682ddd46e184d2b2f0f3a75e": {
+      "title": "Raymond Frankel Nuclear Security Policy Fellow",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "d58c29cc8f17b951e8dd4fe74e514af4": {
+      "title": "Director, US Nuclear Policy",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "051005adccbec9bd1b7f2d8e2d272754": {
+      "title": "Frontier AI Governance",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "dc1b2777222a0c25c08196104ccd2c8b": {
+      "title": "Staff / Principal Research Engineer, AI Safety, Technical Mitigations",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "b677d222ea23be7d1ed274bc5eba98b9": {
+      "title": "Research Internship, Fellow Bill Drexel (Spring 2027)",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "f83a3132cc8bc359a48c44c229a24ea7": {
+      "title": "Newsroom Fellowship (2027)",
+      "org": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "9cd98c8467684b4a0b2758d7bd548297": {
+      "title": "Fieldbuilder, Fellowships",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "291d196712eb6055b0e2e3ad69fa9b30": {
+      "title": "Research Intern, AI Safety, Alignment, and Post-Training",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "726a12f7f8637537f0a2c48675107b8c": {
+      "title": "PhD Position, AI Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "5856eda5b6a5dcc05f2718b46f81d5e8": {
+      "title": "Technical Investigator, Misalignment",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "484f78cd914c4258bb5d42546d74c19a": {
+      "title": "Visiting Research Fellow, Global Health and Development",
+      "org": "",
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-12-21"
+    },
+    "de6b66c6ae4941bf87bbfc43ede904f5": {
+      "title": "SL5 Standards Lead",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "6522d55e0eea4533fb3eac48521e149b": {
+      "title": "Artificial Intelligence Policy Fellow",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "0d7a3a6a9019400bf62af63ca47e3ecc": {
+      "title": "Legislative and Advocacy Strategist, Corruption and Oversight",
+      "org": "",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "543ec70f4a267f2824463ad2ddf3efb2": {
+      "title": "Researcher, Technical AI Governance",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "ed360915b0152bc36f7aecd4bd6591ba": {
+      "title": "Summer Research Fellowship, EU Law",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "05f2b8e4c1faa3afee6526c29f50e735": {
+      "title": "Senior Policy Manager",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "722431901b39c2398744531eb4346cb2": {
+      "title": "Project Manager, AI Governance Training",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "ca36ab90ec651b17ffcf54c3c613f69f": {
+      "title": "Boren Scholarships and Fellowships",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "75153307a49264610fd7fdc601a489d6": {
+      "title": "Legal Fellow, AI Whistleblower Protection Program",
+      "org": "",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "b6b88e562f9d7fda9beecc3f7c401380": {
+      "title": "Research Fellowship (Spring 2027)",
+      "org": "",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "a90425c62639ef1ebbb22e1c2f8dfdb7": {
+      "title": "Research Engineer, Novel AI Platforms for Multiscale Alignment",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "1fac4865005b5d1a8b5395f62ca04920": {
+      "title": "Science and Technology Policy Fellowship",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "2fa2f7667ab866dbcbde2d4f2101f76b": {
+      "title": "Editor / Senior Editor, AI Policy Lab",
+      "org": "",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "da178c8c1dfed94f9c0da5f1dbd961db": {
+      "title": "Summer Undergraduate Research Fellowship",
+      "org": "",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "d0073a143c596f883b375a01ed405871": {
+      "title": "Standards Researcher",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "1038cc61af91c6954b45de405aad5b92": {
+      "title": "Research Fellow",
+      "org": "",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "b461c319a558791951486c76ca25c865": {
+      "title": "List of Potential PhD Supervisors, AI Alignment / Safety",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "0bb7bb6c82c90cad06c2a8c5024555d0": {
+      "title": "List of Recurring Fellowships Relevant to Top Problems",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "00acc49d1c1106e77150fd057da2e2ef": {
+      "title": "Policy Researcher",
+      "org": "",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "000ec13976ee598de9186c558bd97a61": {
+      "title": "AI Security Researcher",
+      "org": "Apollo Research",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "ae6d3e8cbf3e274686748f8a6e8e0076": {
+      "title": "Finance Manager",
+      "org": "Apollo Research",
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-21"
+    },
+    "175327786a6eacdf87d4d6213412a28e": {
+      "title": "Founding Account Executive (Product - Watcher)",
+      "org": "Apollo Research",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "30df4d5392850f90c4f2596a128a1efd": {
+      "title": "Lead Research Scientist/Engineer (Embedded Evaluations)",
+      "org": "Apollo Research",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "ae45ea3786656836f869e9be4567636a": {
+      "title": "Research Operations Manager",
+      "org": "Apollo Research",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "7be848659ca80c8a5eceb30595e84488": {
+      "title": "Research Scientist/Engineer (Fundamental Research)",
+      "org": "Apollo Research",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "ef7536b99c43aa406437c76253e13aff": {
+      "title": "Research Scientist/Engineer, AI Monitoring",
+      "org": "Apollo Research",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "da53ff70a65a0972b2d312898f7c6244": {
+      "title": "Senior Security Engineer",
+      "org": "Apollo Research",
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-12-21"
+    },
+    "07bfbcee94eea776baa52fe70ef9c9da": {
+      "title": "Talent & People Operations Partner, SF",
+      "org": "Apollo Research",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "3a6fd805e4a93b51eb9e45a6ecf89353": {
+      "title": "Anthropic Fellows Program, AI Safety & Security",
+      "org": "Anthropic",
+      "first_seen": "2026-08-17",
+      "last_seen": "2026-12-21"
+    },
+    "def8871428b1a79def31b5bcc5ad6968": {
+      "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
+      "org": "Anthropic",
+      "first_seen": "2026-08-17",
+      "last_seen": "2026-12-21"
+    },
+    "5e55b59d52b2f35b905ec6d3d3a395ae": {
+      "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+      "org": "Anthropic",
+      "first_seen": "2026-06-01",
+      "last_seen": "2026-12-21"
+    },
+    "aa9735ffb203dc209de1bc534dd8663b": {
+      "title": "Compute & Infrastructure Counsel, Regulatory Compliance",
+      "org": "Anthropic",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "6e09a48492a05513e2f6702af257344d": {
+      "title": "Copywriter, Policy",
+      "org": "Anthropic",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "c2b8903df4c5bf2e2bbfe8b47fd91af5": {
+      "title": "Director, Order-to-Cash Assurance",
+      "org": "Anthropic",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "3eb84d9e146407dfe25371a25b21e17d": {
+      "title": "Director, Tax Policy and Special Projects",
+      "org": "Anthropic",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "4a03cb8affb6edd3918308d8aff0da7c": {
+      "title": "EMEA Tax Compliance Lead",
+      "org": "Anthropic",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "0d015c2cef1a0b8296dc069322c2b133": {
+      "title": "Enforcement Analyst, Agentic Alignment",
+      "org": "Anthropic",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "14c5224eb15b70e4fbadc8008f7e8ff1": {
+      "title": "[Expression of Interest] Research Engineer / Scientist, Alignment - London",
+      "org": "Anthropic",
+      "first_seen": "2026-07-06",
+      "last_seen": "2026-12-21"
+    },
+    "e0f8aa9174115e39cbfcad6c101a9ba0": {
+      "title": "Financial Controls & Governance, Corporate Controllership",
+      "org": "Anthropic",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "d0eed00a870b4098e0c892b6b4c41a49": {
+      "title": "Geopolitics Analyst, Policy",
+      "org": "Anthropic",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "fc8af65aeb57dc329281128da7d97e04": {
+      "title": "International Policy Lead, Technical Government Partnerships",
+      "org": "Anthropic",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "23a3aab3a1274f3f11b076a4624a2dab": {
+      "title": "Manager, Compliance & Regulatory Operations",
+      "org": "Anthropic",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-21"
+    },
+    "4b7aa5c497b206feadeec4b8bdff2977": {
+      "title": "People Services Partner, Compliance",
+      "org": "Anthropic",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-21"
+    },
+    "6f3da9c2339228a0cecf9a0a77140ad0": {
+      "title": "Policy Advocacy - Political Research",
+      "org": "Anthropic",
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-21"
+    },
+    "3b869850bf72c5c4252daea63c2840be": {
+      "title": "Policy Communications Manager, DC",
+      "org": "Anthropic",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "25e23b7e2a596c3c26dfd2c8cb9aef98": {
+      "title": "Policy Communications Manager, Responsible Scaling, Security, and Governance",
+      "org": "Anthropic",
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-12-21"
+    },
+    "c46870ee7aefd1cd7fc569630ff2287e": {
+      "title": "Policy Design Lead, Health",
+      "org": "Anthropic",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "48b8754e30a29e244e15db8a777edac8": {
+      "title": "Policy Development, Competition",
+      "org": "Anthropic",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21"
+    },
+    "0a1e1efc6691665b6d5868c6b4b9f51d": {
+      "title": "Policy Development, Technical AI Governance",
+      "org": "Anthropic",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "1669ec5997ba9b2a2c3b8689be7fc324": {
+      "title": "Policy Program Manager, Safeguards Regulatory",
+      "org": "Anthropic",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "cfaf94e1d013aa57854557238c8607c2": {
+      "title": "Product Policy Manager, Customer Engagement",
+      "org": "Anthropic",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "7abbc492788d215c1d9cab4038e34540": {
+      "title": "Product Policy Manager, Product Risk",
+      "org": "Anthropic",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "af6b3a22489912e4d0d0ab9b6786ef70": {
+      "title": "Product Policy Manager, Technical Policy",
+      "org": "Anthropic",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-21"
+    },
+    "6ff0d306a8ac31b6c2396dbba9f68d3c": {
+      "title": "Recruiter, G&A (Policy)",
+      "org": "Anthropic",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "9d3ee850a9559780f187273af7a94282": {
+      "title": "Research Engineer / Scientist, Alignment",
+      "org": "Anthropic",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "e7d143a929efe53582d0f41d5c5e3950": {
+      "title": "Security Risk & Compliance, Agent Security",
+      "org": "Anthropic",
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-12-21"
+    },
+    "71d40d9d3036f1224a423ed9c9fc0c8e": {
+      "title": "Security Risk & Compliance, Data Centers & Compute",
+      "org": "Anthropic",
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-21"
+    },
+    "16257004e8f00a34712d07c768a96bd3": {
+      "title": "Senior Compliance Program Manager, Political Law",
+      "org": "Anthropic",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "bab2aaeb784ebaa20fd177944b7e9d85": {
+      "title": "Supplier Security & Assurance, Security GRC",
+      "org": "Anthropic",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "bd3640846dea315d169c355afa66e253": {
+      "title": "Technical Program Manager, SOX Compliance",
+      "org": "Anthropic",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-21"
+    },
+    "aae41f9952d7a08fad4eea8dd3b53234": {
+      "title": "Software Engineer - Privacy & Compliance",
+      "org": "OpenAI",
+      "first_seen": "2026-02-15",
+      "last_seen": "2026-12-21"
+    },
+    "0bd9cc51e3d093540865688d66600754": {
+      "title": "Research Engineer / Research Scientist, Post-Training \u2014 Collective Alignment (User Signals)",
+      "org": "OpenAI",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "62ce3a9dd8adf4c8c3bd5c31f3b85db3": {
+      "title": "GRC Technical Program Manager, Product Lifecycle Assurance",
+      "org": "OpenAI",
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-21"
+    },
+    "fb51ac65c1e5785258222ff4333ba478": {
+      "title": "Researcher, Alignment CoT Monitorability",
+      "org": "OpenAI",
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-21"
+    },
+    "aff0e4d473eeb5e628aa002381050c7c": {
+      "title": "Technical Program Manager, AI Safety & Safeguards",
+      "org": "OpenAI",
+      "first_seen": "2026-08-17",
+      "last_seen": "2026-12-21"
+    },
+    "08dd6ef0587ec5c4837d9f154a23916b": {
+      "title": "Software Engineer, Host Assurance",
+      "org": "OpenAI",
+      "first_seen": "2026-09-14",
+      "last_seen": "2026-12-21"
+    },
+    "d3d9d16cc267e7e2648858551499f47c": {
+      "title": "Research Program Manager, Governance",
+      "org": "OpenAI",
+      "first_seen": "2026-09-14",
+      "last_seen": "2026-12-21"
+    },
+    "3206f72a8c2cb2a61f145e57db5d0c3d": {
+      "title": "Regulatory Operations Analyst, User Safety & Risk Operations",
+      "org": "OpenAI",
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-21"
+    },
+    "c8b78bead52606f4bfacebe2ce6b3d66": {
+      "title": "Applied Risk Standards Architect",
+      "org": "OpenAI",
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-21"
+    },
+    "94c578209f1c173c7fb2a46acc7091e1": {
+      "title": "Compliance Program Manager \u2014 Regulatory Compliance",
+      "org": "OpenAI",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-21"
+    },
+    "2782bd90487b6c4c604dd26338d66aa3": {
+      "title": "Research Scientist / Research Engineer, Safety + Alignment, Search",
+      "org": "OpenAI",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "7cef84696f5c0d3d6ada61bc6c8b5f16": {
+      "title": "Europe Trade Compliance Lead",
+      "org": "OpenAI",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-21"
+    },
+    "0290d16053cb63d2865cb6653e7dc981": {
+      "title": "Head of India Policy, Global Affairs",
+      "org": "OpenAI",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "0ddc45d92ebe8c41a717b7dbc4316c56": {
+      "title": "Applied Scientist, Product Policy Research & Measurement",
+      "org": "OpenAI",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-21"
+    },
+    "82dc5d841bfd04934188b72e0b9d185e": {
+      "title": "Certification Operations and Policy Program Manager",
+      "org": "OpenAI",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    "47bed5979974ae13d974562acfef07e8": {
+      "title": "Investigations Manager, Misalignment",
+      "org": "OpenAI",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "90e996b17666f1e8b254738076931a7c": {
+      "title": "DACH Policy & Partnerships Lead",
+      "org": "OpenAI",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    "24ecf81a576eee147215df339d6c96dc": {
+      "title": "Technical Policy Researcher",
+      "org": "",
+      "first_seen": "2026-09-21",
       "last_seen": "2026-12-15"
     },
     "d5e7950c6f7c79a26824cbe758d2f5ac": {
@@ -391,58 +1501,10 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-15"
     },
-    "5856eda5b6a5dcc05f2718b46f81d5e8": {
-      "title": "Technical Investigator, Misalignment",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "bb6b08ff668ba2d5f0f151fc19d0f2c2": {
-      "title": "Breakthrough Fellowship",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "53825c7d1a915601b1db1af5242e6cbd": {
-      "title": "AI Safety Context Accelerator",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "bb19e538d3e50893bdca4b5ff932d5a0": {
-      "title": "Policy Lead, California",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "77b4dc2839e1a42b0147a2395e70090f": {
-      "title": "AI and Fiscal Policy Fellow",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "f8f89e5542802d04401b6db13915bb9b": {
-      "title": "Talent Pool, Senior Policy Experts in AI",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "3874508ccb02dbf6e0ccfc67506402da": {
-      "title": "Technical AI Governance DPhil Studentship",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
     "401ae3635380bf669f30c7bb8fd12af4": {
       "title": "Instructor, Deep Field Fellowship",
       "org": "",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "76a913d7b5aa177ad03fa189310ad752": {
-      "title": "Fellow",
-      "org": "",
-      "first_seen": "2026-10-26",
       "last_seen": "2026-12-15"
     },
     "86ca30ec8f224a2d364fc0bf251facb4": {
@@ -451,188 +1513,14 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15"
     },
-    "ae28c3c6c5fc0db1a8740d443530548a": {
-      "title": "Fellowship (Fall 2026)",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "543ec70f4a267f2824463ad2ddf3efb2": {
-      "title": "Researcher, Technical AI Governance",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "cde1eb0dc31b3f8d8a5122f1928dacf4": {
-      "title": "Policy Lead",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "fc58dd49ca257dcbd6efe652d4e2556e": {
-      "title": "Program Lead, Technical AI Safety Project Sprint",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "e49acfc6a391e80be0390c49ecbfb351": {
-      "title": "Researcher, Alignment Interpretability",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "985b494f1ca0b9cc30fdf2e657434fdf": {
-      "title": "Research Program Associate, AI Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "ed360915b0152bc36f7aecd4bd6591ba": {
-      "title": "Summer Research Fellowship, EU Law",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "e71bc8475bf6215bd300d77a5b559488": {
-      "title": "Senior AI Fellow, California Governor's Office of Emergency Services",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "d58c29cc8f17b951e8dd4fe74e514af4": {
-      "title": "Director, US Nuclear Policy",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "50959fc840ec180f3a545fc35096bad9": {
-      "title": "Postdoctoral Research Fellow, AI, Natural and Artificial Minds",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "96049f0eca390237df15eb83639cff55": {
-      "title": "U.S. Policy Associate",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "6f9f9a8d86366543c66bc27a4798d3e3": {
-      "title": "Legislative Associate",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "5d695b81054c8a64146ecdcb5281ac2a": {
-      "title": "Request for Proposals, AI Safety Grant",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
     "7ba9da5360582eee9294bf082de55622": {
       "title": "PhD Fellowship, Cooperative AI (2027)",
       "org": "",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-15"
     },
-    "43c7eff8834b9f0a84bd157500832b71": {
-      "title": "Principal, Programs and Policy, Political Economy of AI",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "0ea28cd3682ddd46e184d2b2f0f3a75e": {
-      "title": "Raymond Frankel Nuclear Security Policy Fellow",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "593b3b13e0390daf4a57a6fc68839047": {
-      "title": "Fellowship",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "cf2870864fe9de36227d9ebed83d7b4a": {
-      "title": "Senior Research Scientist, AI Safety Evaluations",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "92190cd0ed57e4184130f20c7a6a90db": {
-      "title": "Head of U.S. Policy",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "6880dae56ac1655f4de604976b6f3188": {
-      "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "593a670c1e1a9b3c9a9989a61dfd11c1": {
-      "title": "Fellow / Senior Fellow, Technology and National Security Program",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "a8f7e3ce09a9622dc8c281ddab432299": {
-      "title": "Research Engineer / Scientist, Alignment Science, London",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "d0a896a621c64009079a711bc7af543a": {
-      "title": "Research Scientist, Multi-Agent Safety and Alignment",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "6973af770b8928ad439c5e0dd45a47d8": {
-      "title": "Data Scientist / Senior Data Scientist, AI Policy",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "f76295a90a3d151bdc4ba02fdb34b4e0": {
-      "title": "Policy Director / Senior Policy Director, Frontier Safety, Accountability and Preparedness",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "c5aa0510c05b4525b247ab8cce286dbf": {
-      "title": "Policy Advisor, AI Governance",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "553223be89b700f6cec2570418e8c052": {
-      "title": "State Policy Director",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "d0a93d5711e61f9f19a873def87b9dcc": {
-      "title": "Summer Research Fellowship, Legal Frontiers",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "8982499a2f6c2085753b0e6a0fc40882": {
-      "title": "Internship, Machine Learning and AI Safety Research, Beijing",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
     "4cb23c077ee9d02296e20646a2c4318f": {
       "title": "Internship, Nuclear Policy Research (Spring 2027)",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "f7dd7d2794824e37c795d930119308e7": {
-      "title": "Career Bootcamp, AI Safety",
       "org": "",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-15"
@@ -643,202 +1531,10 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-12-15"
     },
-    "1411ff92ae2066f91ecfe49efdec2814": {
-      "title": "Head of AI Safety and Security Research",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "de330924b713f4d97ff7b6900dbfdb69": {
-      "title": "Policy Analyst",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "c3424e03052bc38f15c6b39ec458f8bb": {
-      "title": "List of US Policy Fellowships",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "2732ecb079832be98ef60b06595bdfd2": {
-      "title": "Field Research Fellowship",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "9cd98c8467684b4a0b2758d7bd548297": {
-      "title": "Fieldbuilder, Fellowships",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "57770f59fdd655bb7743cf62b8830bcc": {
-      "title": "Model Policy Manager, Emerging AI Misuse",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "d1f7075a38c50f2705536a936cd53b95": {
-      "title": "Senior GenAI Safety Researcher, Frontier Risk",
-      "org": "",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "c64e9a378679cc7c4e97a712c5941a2e": {
-      "title": "Founders Fellowship",
-      "org": "",
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-12-15"
-    },
-    "e4e0edd36bed62fe0f6d3eb6a3af423f": {
-      "title": "Policy Director",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "465d7a7f2053aaeaa03b2033286f2bf0": {
-      "title": "Summer Fellowship",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "e03e03b3ede1a9ce224b897a8dae9d36": {
-      "title": "Lead Machine Learning Engineer, National Security and AI Safety",
-      "org": "",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-12-15"
-    },
-    "ec81888f20011c4241c7d773e8fb1498": {
-      "title": "Research Fellow, AI Interpretability",
-      "org": "",
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
-    },
-    "2736a786c3220deb638ade81929950ac": {
-      "title": "Research Scientist, Frontier AI Safety and Alignment",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "c83ae323cdad3eb85e21032977da1d5e": {
-      "title": "Member of Technical Staff, Automating AI Safety Research",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "2a44314850d1a1b4e2befbeeb3431905": {
-      "title": "Teacher, Technical AI Safety / AI Governance and Strategy",
-      "org": "",
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-12-15"
-    },
-    "c784b5cdaadcc4301e192bb0cd52df22": {
-      "title": "EU Policy Officer",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "e672b625316b38c682fbfd50c08d8874": {
-      "title": "Government Fellows",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "6d79a8136de456a8ff2c250fd2ff2339": {
-      "title": "Evals, Benchmarks, AI Safety",
-      "org": "",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "fe107794bb9a48a40eda1d2973dd0723": {
-      "title": "Expressions of Interest, Policy and Engineering",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "2a96ce11691b3b4b921276de9c7bb06c": {
-      "title": "Senior / Principal Materials Scientist, AI Safety",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "4a83bb12243ffd5a7f09e26c02a7d1d4": {
-      "title": "Distinguished Chair, Space Defense Policy",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "8b6001e5ff0702af9eeeeb51f4ff5194": {
-      "title": "Director, Government Affairs",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "3f37697d28aa75bbdf73eee4681f83ce": {
-      "title": "Senior Counsel, Technology Policy",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "88b22c374673eeb9fdadacf4029c13be": {
-      "title": "Head of Public Affairs",
-      "org": "",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-15"
-    },
-    "7211084e4c1f3d5da30912b793377607": {
-      "title": "US Policy Team Member",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "1cb3a85b1414378009460437d2d24485": {
-      "title": "Member of Staff, Government Affairs",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "2fa2f7667ab866dbcbde2d4f2101f76b": {
-      "title": "Editor / Senior Editor, AI Policy Lab",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "3ea117cede2cde11978e880f201acfa3": {
-      "title": "Policy Analyst / Senior Policy Analyst",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "75153307a49264610fd7fdc601a489d6": {
-      "title": "Legal Fellow, AI Whistleblower Protection Program",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
     "b5d980fc92c3d9cf244ea75dffb0c6e5": {
       "title": "Politico Fellows (2027-2028)",
       "org": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "bb6c69e573cf44fb4f8a1c2120fa3967": {
-      "title": "Policy Analyst, AI Risk and Governance",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "767fa410703522f0e022f34c19704a8e": {
-      "title": "Internships, US Policy",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "96f62e902152ec365be811f4210f1751": {
-      "title": "Policy Counsel",
-      "org": "",
-      "first_seen": "2026-11-09",
       "last_seen": "2026-12-15"
     },
     "f8a9fd3034428d27e760b161dd85e0c5": {
@@ -847,148 +1543,10 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-15"
     },
-    "ddf1156ca1293d2bf6dd659cc4adf3bc": {
-      "title": "Research Engineer, Chemical, Biological, and Nuclear AI Safety, London",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "4ca330f4b3ea39c769977bc89cb542c1": {
-      "title": "Intern, Center for China Analysis, Foreign Policy and National Security, (Winter / Spring)",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "8a5b11bb0d4eee57f52abe9527fbf4d2": {
-      "title": "List of Top US Policy Master's Programmes",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "9542873e212bb736415cb2be1dea2250": {
-      "title": "AI Policy Associate / AI Policy Researcher",
-      "org": "",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "c73204d480e2f27a4297092e87980c46": {
-      "title": "Virologist, AI Safety and Evaluations",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "363049f99952c1406ca6897b4305a2f9": {
-      "title": "Policy Generalist",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
     "43efb91ff6fb9a022aa8a3104ccf6347": {
       "title": "AI Governance Grantmaker / Senior AI Governance Grantmaker",
       "org": "",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
-    },
-    "d343393d57809901b3e5e1d7e7c92d38": {
-      "title": "Technical AI Safety Project Sprint",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "d9bacdf123a8bcb7af621fc3c28618ea": {
-      "title": "Principal, Programs and Policy, Philanthropic Partnerships",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "fa526f484632cdf1a5bf8c46b4ee9077": {
-      "title": "Research Fellow, AI Alignment and Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "f97a344957fcfe8618170e9d3e68a55b": {
-      "title": "Non-Trivial Fellowship",
-      "org": "",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "85df967ae25f546ade080c34cb3ba8ba": {
-      "title": "AI Fellowship, Member of Technical Staff",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "0e3fe3c483b31c0748bfea4a3160132b": {
-      "title": "Researcher, Alignment Chain of Thought Monitorability",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "051005adccbec9bd1b7f2d8e2d272754": {
-      "title": "Frontier AI Governance",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "dc1b2777222a0c25c08196104ccd2c8b": {
-      "title": "Staff / Principal Research Engineer, AI Safety, Technical Mitigations",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "f83a3132cc8bc359a48c44c229a24ea7": {
-      "title": "Newsroom Fellowship (2027)",
-      "org": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "b677d222ea23be7d1ed274bc5eba98b9": {
-      "title": "Research Internship, Fellow Bill Drexel (Spring 2027)",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "726a12f7f8637537f0a2c48675107b8c": {
-      "title": "PhD Position, AI Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "da178c8c1dfed94f9c0da5f1dbd961db": {
-      "title": "Summer Undergraduate Research Fellowship",
-      "org": "",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "484f78cd914c4258bb5d42546d74c19a": {
-      "title": "Visiting Research Fellow, Global Health and Development",
-      "org": "",
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
-    },
-    "de6b66c6ae4941bf87bbfc43ede904f5": {
-      "title": "SL5 Standards Lead",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "58a07fb96dfb00d2519d2ae689c533eb": {
-      "title": "Pre-Doctoral Fellows Program",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "6522d55e0eea4533fb3eac48521e149b": {
-      "title": "Artificial Intelligence Policy Fellow",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "fafeeac84365391e52e5c51e81ce1653": {
-      "title": "Model Policy Manager, Agentic Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
       "last_seen": "2026-12-15"
     },
     "74751676822638defceaf0cec177744e": {
@@ -997,328 +1555,10 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-15"
     },
-    "722431901b39c2398744531eb4346cb2": {
-      "title": "Project Manager, AI Governance Training",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "f64a4d4d395b7e220e9702ae22924d30": {
-      "title": "Congressional Fellow",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "116f574fc4567139a16cd0dc1da18ba3": {
-      "title": "Robot Integration Engineer, Physical AI Safety and Security",
-      "org": "",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "ca36ab90ec651b17ffcf54c3c613f69f": {
-      "title": "Boren Scholarships and Fellowships",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "62e38d8469097f51b509245c4d0cf822": {
-      "title": "Researcher, Alignment",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "a90425c62639ef1ebbb22e1c2f8dfdb7": {
-      "title": "Research Engineer, Novel AI Platforms for Multiscale Alignment",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "1fac4865005b5d1a8b5395f62ca04920": {
-      "title": "Science and Technology Policy Fellowship",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "d0073a143c596f883b375a01ed405871": {
-      "title": "Standards Researcher",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "1038cc61af91c6954b45de405aad5b92": {
-      "title": "Research Fellow",
-      "org": "",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "b461c319a558791951486c76ca25c865": {
-      "title": "List of Potential PhD Supervisors, AI Alignment / Safety",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "0bb7bb6c82c90cad06c2a8c5024555d0": {
-      "title": "List of Recurring Fellowships Relevant to Top Problems",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "00acc49d1c1106e77150fd057da2e2ef": {
-      "title": "Policy Researcher",
-      "org": "",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "000ec13976ee598de9186c558bd97a61": {
-      "title": "AI Security Researcher",
-      "org": "Apollo Research",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "ae6d3e8cbf3e274686748f8a6e8e0076": {
-      "title": "Finance Manager",
-      "org": "Apollo Research",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-12-15"
-    },
-    "175327786a6eacdf87d4d6213412a28e": {
-      "title": "Founding Account Executive (Product - Watcher)",
-      "org": "Apollo Research",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
     "d9ecface644222186f62a68d6126b99d": {
       "title": "GTM Associate (Product - Watcher)",
       "org": "Apollo Research",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "30df4d5392850f90c4f2596a128a1efd": {
-      "title": "Lead Research Scientist/Engineer (Embedded Evaluations)",
-      "org": "Apollo Research",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "ae45ea3786656836f869e9be4567636a": {
-      "title": "Research Operations Manager",
-      "org": "Apollo Research",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "7be848659ca80c8a5eceb30595e84488": {
-      "title": "Research Scientist/Engineer (Fundamental Research)",
-      "org": "Apollo Research",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "ef7536b99c43aa406437c76253e13aff": {
-      "title": "Research Scientist/Engineer, AI Monitoring",
-      "org": "Apollo Research",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "da53ff70a65a0972b2d312898f7c6244": {
-      "title": "Senior Security Engineer",
-      "org": "Apollo Research",
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
-    },
-    "07bfbcee94eea776baa52fe70ef9c9da": {
-      "title": "Talent & People Operations Partner, SF",
-      "org": "Apollo Research",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "3a6fd805e4a93b51eb9e45a6ecf89353": {
-      "title": "Anthropic Fellows Program, AI Safety & Security",
-      "org": "Anthropic",
-      "first_seen": "2026-08-17",
-      "last_seen": "2026-12-15"
-    },
-    "def8871428b1a79def31b5bcc5ad6968": {
-      "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
-      "org": "Anthropic",
-      "first_seen": "2026-08-17",
-      "last_seen": "2026-12-15"
-    },
-    "5e55b59d52b2f35b905ec6d3d3a395ae": {
-      "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
-      "org": "Anthropic",
-      "first_seen": "2026-06-01",
-      "last_seen": "2026-12-15"
-    },
-    "aa9735ffb203dc209de1bc534dd8663b": {
-      "title": "Compute & Infrastructure Counsel, Regulatory Compliance",
-      "org": "Anthropic",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "6e09a48492a05513e2f6702af257344d": {
-      "title": "Copywriter, Policy",
-      "org": "Anthropic",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "c2b8903df4c5bf2e2bbfe8b47fd91af5": {
-      "title": "Director, Order-to-Cash Assurance",
-      "org": "Anthropic",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "3eb84d9e146407dfe25371a25b21e17d": {
-      "title": "Director, Tax Policy and Special Projects",
-      "org": "Anthropic",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "4a03cb8affb6edd3918308d8aff0da7c": {
-      "title": "EMEA Tax Compliance Lead",
-      "org": "Anthropic",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "0d015c2cef1a0b8296dc069322c2b133": {
-      "title": "Enforcement Analyst, Agentic Alignment",
-      "org": "Anthropic",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "14c5224eb15b70e4fbadc8008f7e8ff1": {
-      "title": "[Expression of Interest] Research Engineer / Scientist, Alignment - London",
-      "org": "Anthropic",
-      "first_seen": "2026-07-06",
-      "last_seen": "2026-12-15"
-    },
-    "fc8af65aeb57dc329281128da7d97e04": {
-      "title": "International Policy Lead, Technical Government Partnerships",
-      "org": "Anthropic",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "23a3aab3a1274f3f11b076a4624a2dab": {
-      "title": "Manager, Compliance & Regulatory Operations",
-      "org": "Anthropic",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
-    },
-    "4b7aa5c497b206feadeec4b8bdff2977": {
-      "title": "People Services Partner, Compliance",
-      "org": "Anthropic",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "6f3da9c2339228a0cecf9a0a77140ad0": {
-      "title": "Policy Advocacy - Political Research",
-      "org": "Anthropic",
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-12-15"
-    },
-    "3b869850bf72c5c4252daea63c2840be": {
-      "title": "Policy Communications Manager, DC",
-      "org": "Anthropic",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "25e23b7e2a596c3c26dfd2c8cb9aef98": {
-      "title": "Policy Communications Manager, Responsible Scaling, Security, and Governance",
-      "org": "Anthropic",
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
-    },
-    "c46870ee7aefd1cd7fc569630ff2287e": {
-      "title": "Policy Design Lead, Health",
-      "org": "Anthropic",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "48b8754e30a29e244e15db8a777edac8": {
-      "title": "Policy Development, Competition",
-      "org": "Anthropic",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    "1669ec5997ba9b2a2c3b8689be7fc324": {
-      "title": "Policy Program Manager, Safeguards Regulatory",
-      "org": "Anthropic",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "7abbc492788d215c1d9cab4038e34540": {
-      "title": "Product Policy Manager, Product Risk",
-      "org": "Anthropic",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "af6b3a22489912e4d0d0ab9b6786ef70": {
-      "title": "Product Policy Manager, Technical Policy",
-      "org": "Anthropic",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15"
-    },
-    "6ff0d306a8ac31b6c2396dbba9f68d3c": {
-      "title": "Recruiter, G&A (Policy)",
-      "org": "Anthropic",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "9d3ee850a9559780f187273af7a94282": {
-      "title": "Research Engineer / Scientist, Alignment",
-      "org": "Anthropic",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "e7d143a929efe53582d0f41d5c5e3950": {
-      "title": "Security Risk & Compliance, Agent Security",
-      "org": "Anthropic",
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-12-15"
-    },
-    "71d40d9d3036f1224a423ed9c9fc0c8e": {
-      "title": "Security Risk & Compliance, Data Centers & Compute",
-      "org": "Anthropic",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-12-15"
-    },
-    "bab2aaeb784ebaa20fd177944b7e9d85": {
-      "title": "Supplier Security & Assurance, Security GRC",
-      "org": "Anthropic",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "bd3640846dea315d169c355afa66e253": {
-      "title": "Technical Program Manager, SOX Compliance",
-      "org": "Anthropic",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-15"
-    },
-    "aae41f9952d7a08fad4eea8dd3b53234": {
-      "title": "Software Engineer - Privacy & Compliance",
-      "org": "OpenAI",
-      "first_seen": "2026-02-15",
-      "last_seen": "2026-12-15"
-    },
-    "0bd9cc51e3d093540865688d66600754": {
-      "title": "Research Engineer / Research Scientist, Post-Training \u2014 Collective Alignment (User Signals)",
-      "org": "OpenAI",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-15"
-    },
-    "62ce3a9dd8adf4c8c3bd5c31f3b85db3": {
-      "title": "GRC Technical Program Manager, Product Lifecycle Assurance",
-      "org": "OpenAI",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-12-15"
-    },
-    "fb51ac65c1e5785258222ff4333ba478": {
-      "title": "Researcher, Alignment CoT Monitorability",
-      "org": "OpenAI",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-15"
-    },
-    "aff0e4d473eeb5e628aa002381050c7c": {
-      "title": "Technical Program Manager, AI Safety & Safeguards",
-      "org": "OpenAI",
-      "first_seen": "2026-08-17",
       "last_seen": "2026-12-15"
     },
     "8ec1e6dcb81a36fa53adddeab8162014": {
@@ -1327,76 +1567,16 @@
       "first_seen": "2026-09-07",
       "last_seen": "2026-12-15"
     },
-    "08dd6ef0587ec5c4837d9f154a23916b": {
-      "title": "Software Engineer, Host Assurance",
-      "org": "OpenAI",
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-12-15"
-    },
-    "d3d9d16cc267e7e2648858551499f47c": {
-      "title": "Research Program Manager, Governance",
-      "org": "OpenAI",
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-12-15"
-    },
-    "3206f72a8c2cb2a61f145e57db5d0c3d": {
-      "title": "Regulatory Operations Analyst, User Safety & Risk Operations",
-      "org": "OpenAI",
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-12-15"
-    },
-    "c8b78bead52606f4bfacebe2ce6b3d66": {
-      "title": "Applied Risk Standards Architect",
-      "org": "OpenAI",
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-12-15"
-    },
     "5189dca9248d92812034893947280b69": {
       "title": "Model Policy Manager, National Security",
       "org": "OpenAI",
       "first_seen": "2026-09-21",
       "last_seen": "2026-12-15"
     },
-    "94c578209f1c173c7fb2a46acc7091e1": {
-      "title": "Compliance Program Manager \u2014 Regulatory Compliance",
-      "org": "OpenAI",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-15"
-    },
-    "2782bd90487b6c4c604dd26338d66aa3": {
-      "title": "Research Scientist / Research Engineer, Safety + Alignment, Search",
-      "org": "OpenAI",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
-    "7cef84696f5c0d3d6ada61bc6c8b5f16": {
-      "title": "Europe Trade Compliance Lead",
-      "org": "OpenAI",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-15"
-    },
     "5cfd18155d8528d1390941d9a74d9d4f": {
       "title": "Counsel, AI Safety & Cyber Incident Response",
       "org": "OpenAI",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-15"
-    },
-    "0290d16053cb63d2865cb6653e7dc981": {
-      "title": "Head of India Policy, Global Affairs",
-      "org": "OpenAI",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "0ddc45d92ebe8c41a717b7dbc4316c56": {
-      "title": "Applied Scientist, Product Policy Research & Measurement",
-      "org": "OpenAI",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-15"
-    },
-    "82dc5d841bfd04934188b72e0b9d185e": {
-      "title": "Certification Operations and Policy Program Manager",
-      "org": "OpenAI",
-      "first_seen": "2026-11-23",
       "last_seen": "2026-12-15"
     },
     "b64f7282c298c3534d64204fce23b95f": {
@@ -1763,12 +1943,6 @@
       "title": "Summer Fellowship, US",
       "org": "",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-23"
-    },
-    "49075bf16c1cbc2a6e009785f3e9af7b": {
-      "title": "Principal Research Scientist, AI Safety",
-      "org": "",
-      "first_seen": "2026-10-05",
       "last_seen": "2026-11-23"
     },
     "5a627c6b94869e04ac7873219f1d4635": {

@@ -156,10 +156,10 @@ LLM_SCRAPE_ORGS = [
     {"name": "Oxford Internet Institute", "careers_url": "https://www.oii.ox.ac.uk/people/vacancies/", "ai_focused": False},
     {"name": "Oxford Martin School", "careers_url": "https://www.oxfordmartin.ox.ac.uk/vacancies/", "ai_focused": False},
     # NOTE: cser.ac.uk returns 403 on both /opportunities/ and /people/join-us/ — blocks scrapers
-    {"name": "Leverhulme Centre for the Future of Intelligence", "careers_url": "https://lcfi.ac.uk/opportunities/", "ai_focused": True},
-    {"name": "Royal United Services Institute (RUSI)", "careers_url": "https://rusi.org/about/careers", "ai_focused": False},
-    {"name": "Institute for Government", "careers_url": "https://www.instituteforgovernment.org.uk/about-us/work-for-us", "ai_focused": False},
-    {"name": "Istituto Affari Internazionali", "careers_url": "https://www.iai.it/en/jobs", "ai_focused": False},
+    {"name": "Leverhulme Centre for the Future of Intelligence", "careers_url": "https://www.lcfi.ac.uk/get-involved/vacancies", "ai_focused": True},
+    {"name": "Royal United Services Institute (RUSI)", "careers_url": "https://www.rusi.org/careers", "ai_focused": False},
+    {"name": "Institute for Government", "careers_url": "https://www.instituteforgovernment.org.uk/about-us/careers/current-vacancies", "ai_focused": False},
+    {"name": "Istituto Affari Internazionali", "careers_url": "https://www.iai.it/en/internships-jobs", "ai_focused": False},
 
     # --- D. Fellowships ---
     {"name": "Horizon Fellowship", "careers_url": "https://www.horizonfellowship.org/", "ai_focused": True},
